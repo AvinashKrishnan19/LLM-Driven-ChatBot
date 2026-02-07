@@ -1,0 +1,7 @@
+Flask
+Flask-Cors
+sentence-transformers
+faiss-cpu
+scikit-learn
+mysql-connector-python
+numpy

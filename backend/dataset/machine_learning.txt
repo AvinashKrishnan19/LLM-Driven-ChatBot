@@ -1,0 +1,19 @@
+Machine Learning is a subset of Artificial Intelligence that enables systems to learn from data without explicit programming.
+
+Supervised learning uses labeled datasets and includes algorithms such as Linear Regression, Logistic Regression, Decision Trees, and Random Forest.
+
+Unsupervised learning works with unlabeled data and includes K-Means clustering and Hierarchical clustering.
+
+Reinforcement learning uses rewards and penalties to train agents.
+
+Training data is used to teach the model, while testing data evaluates performance.
+
+Overfitting occurs when a model performs well on training data but poorly on unseen data.
+
+Underfitting happens when a model is too simple to capture data patterns.
+
+Feature engineering improves model performance by selecting and transforming variables.
+
+Evaluation metrics include accuracy, precision, recall, F1-score, and RMSE.
+
+Cross-validation helps in assessing model generalization.

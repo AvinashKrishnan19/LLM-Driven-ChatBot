@@ -1,0 +1,19 @@
+Artificial Intelligence is the field of computer science that focuses on creating systems capable of performing tasks that normally require human intelligence.
+
+AI systems can perform reasoning, learning, perception, problem solving, and decision making.
+
+Types of Artificial Intelligence include Narrow AI, General AI, and Super AI.
+
+Narrow AI is designed to perform a specific task such as voice recognition or image classification.
+
+General AI refers to a system that can perform any intellectual task that a human can do.
+
+Super AI surpasses human intelligence and is currently theoretical.
+
+AI applications include healthcare diagnosis, recommendation systems, autonomous vehicles, chatbots, and fraud detection.
+
+Ethical issues in AI include bias, transparency, data privacy, and accountability.
+
+AI systems rely heavily on data quality to produce accurate results.
+
+Rule-based AI systems use predefined rules, while learning-based systems improve from data.

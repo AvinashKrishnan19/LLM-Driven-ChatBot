@@ -1,0 +1,105 @@
+A database is an organized collection of data stored electronically.
+Databases allow efficient storage, retrieval, and management of data.
+They are essential components of modern software applications.
+Databases replace traditional file-based storage systems.
+They support concurrent access by multiple users.
+Databases ensure data consistency and integrity.
+They reduce data redundancy through structured design.
+A Database Management System (DBMS) is software used to manage databases.
+Popular DBMS examples include MySQL, PostgreSQL, Oracle, and SQL Server.
+Databases can be classified based on structure and usage.
+
+Relational databases store data in tables with rows and columns.
+Each table represents an entity such as users or orders.
+Rows represent records, and columns represent attributes.
+Primary keys uniquely identify each record in a table.
+Foreign keys create relationships between tables.
+SQL (Structured Query Language) is used to interact with relational databases.
+SQL supports data definition, manipulation, and control.
+DDL commands include CREATE, ALTER, and DROP.
+DML commands include INSERT, UPDATE, DELETE, and SELECT.
+DCL commands manage access permissions.
+
+Normalization is the process of organizing data to reduce redundancy.
+First Normal Form removes repeating groups.
+Second Normal Form removes partial dependency.
+Third Normal Form removes transitive dependency.
+Normalization improves database efficiency and consistency.
+Denormalization may be used to improve performance.
+Indexes improve data retrieval speed.
+An index works like a book index for faster searching.
+Too many indexes can slow down write operations.
+Choosing proper indexes is important for performance.
+
+Transactions ensure reliable database operations.
+A transaction is a sequence of database operations.
+ACID properties define transaction reliability.
+Atomicity ensures all operations complete or none do.
+Consistency ensures data remains valid after transactions.
+Isolation prevents interference between concurrent transactions.
+Durability ensures committed data is saved permanently.
+Transactions are widely used in banking systems.
+Rollback undoes changes when errors occur.
+Commit saves changes permanently.
+
+MySQL is a popular open-source relational database.
+It is widely used in web applications.
+MySQL supports large-scale data storage.
+It provides strong security features.
+PostgreSQL is known for advanced SQL compliance.
+Oracle Database is used in enterprise applications.
+SQL Server integrates well with Microsoft products.
+SQLite is a lightweight embedded database.
+NoSQL databases handle unstructured or semi-structured data.
+They are designed for scalability and flexibility.
+
+MongoDB is a popular NoSQL database.
+It stores data in JSON-like documents.
+Cassandra is designed for distributed systems.
+Redis is an in-memory key-value database.
+NoSQL databases support horizontal scaling.
+They are commonly used in big data applications.
+CAP theorem explains trade-offs in distributed databases.
+Databases can be centralized or distributed.
+Distributed databases store data across multiple locations.
+They improve availability and fault tolerance.
+
+Data security is critical in database systems.
+Authentication verifies user identity.
+Authorization controls access privileges.
+Encryption protects sensitive data.
+Backup and recovery prevent data loss.
+Regular backups are essential.
+Replication copies data to multiple servers.
+Sharding splits data across servers.
+Database logs track system activities.
+Auditing helps detect unauthorized access.
+
+Database performance tuning improves response time.
+Query optimization reduces execution time.
+Proper schema design improves performance.
+Stored procedures execute precompiled SQL code.
+Triggers execute automatically on events.
+Views provide virtual tables.
+Materialized views store query results.
+Databases support full-text search.
+They support constraints like NOT NULL and UNIQUE.
+Constraints maintain data validity.
+
+Data warehouses store historical data.
+They support business intelligence and analytics.
+OLTP systems handle daily transactions.
+OLAP systems support analytical queries.
+ETL processes extract, transform, and load data.
+Star schema is common in data warehouses.
+Snowflake schema is a normalized version.
+Big data systems integrate with databases.
+Cloud databases offer scalability and flexibility.
+Examples include Amazon RDS and Google Cloud SQL.
+
+Database administrators manage and maintain databases.
+They ensure availability and security.
+They monitor performance and backups.
+Databases are essential for modern applications.
+They power banking, healthcare, e-commerce, and education systems.
+Every software engineer must understand databases.
